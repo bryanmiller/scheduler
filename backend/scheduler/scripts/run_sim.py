@@ -35,7 +35,7 @@ def main(*,
     # Parsed program file (this replaces the program picker from Schedule)
     with open(programs_ids, 'r') as file:
         programs_list = [line.strip() for line in file if line.strip()[0] != '#']
-    # programs_list = ['p-1243', 'p-11ba', 'p-140a', 'p-ccb', 'p-140c', 'p-12be']
+    programs_list = ['p-1243', 'p-11ba', 'p-140a', 'p-ccb', 'p-140c', 'p-12be']
     # programs_list = None
     # programs_list = ['p-1260', 'p-183b'] # ToO in dev
     # programs_list = ['p-12be'] # visitor instruments in dev
@@ -49,7 +49,7 @@ def main(*,
     # programs_list = ['p-db2']  # 26B-0301-Q in prd
     # programs_list = ['p-cd8']  # 26B-0149-Q in prd
     # programs_list = ['p-cd8']  # 26B-0149-Q in prd
-    programs_list = ['p-d18', 'p-cb1', 'p-d38']  # 26B-0364-Q in prd, twice-sched telluric investigation
+    # programs_list = ['p-d18', 'p-cb1', 'p-d38']  # 26B-0364-Q in prd, twice-sched telluric investigation
     # programs_list = ['p-191d']  # 26B-0612-Q (26B-Q-336) in dev
 
     # Create Parameters
